@@ -1,4 +1,4 @@
-FROM oven/bun:1.4
+FROM oven/bun:1.5
 
 # Single source for the Playwright version: browser install below and the per-theme
 # `playwright-chromium` dependency (scripts/init-themes.ts) must match.
